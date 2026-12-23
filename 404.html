@@ -28,6 +28,9 @@
 <meta property="business:contact_data:postal_code" content="11000">
 <meta property="business:contact_data:country_name" content="Сербия">
 <!--meta:end-->
+<script>/* класс js — до первого показа, чтобы не мелькала раскладка «без JS»; если скрипт сайта не загрузился — вернуть её */
+(function(h){h.classList.add('js');setTimeout(function(){h.classList.contains('booted')||h.classList.remove('js')},9000)})(document.documentElement)</script>
+<!--bd:start--><link rel="preload" as="image" href="/img/bg/wall.webp" fetchpriority="high"><!--bd:end-->
 <meta name="theme-color" content="#c4ab86">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -36,11 +39,12 @@
 <!-- шрифты не держат первый показ страницы: стиль грузится параллельно, текст сразу виден системным шрифтом -->
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=PT+Sans:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet"></noscript>
-  <script type="module" crossorigin src="/assets/index-OSh7TtzP.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-B_Es1-aO.css">
+  <script type="module" crossorigin src="/assets/index-C7jOCGXk.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DZDU7HVC.css">
 </head>
 <body>
 <!--body:start--><a class="skip" href="#a-home">Перейти к содержанию</a>
+<div id="under" aria-hidden="true"><div id="under-p"></div></div>
 <canvas id="stage" aria-hidden="true"></canvas>
 <div id="view"><main id="world">
 <section class="area home" id="a-home" data-area="home" aria-labelledby="h-home">
